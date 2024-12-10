@@ -3,15 +3,26 @@ Welcome to the AirTagTag wiki!
 Note the build flags:
 
 [env:esp32dev]
+
 platform = espressif32
+
 board = esp32dev
+
 framework = arduino
+
 monitor_speed = 115200
+
 lib_deps = 
+
 	ESPAsyncWebServer
+
 	AsyncTCP
+
 **debug_build_flags = -g0**
+
 **board_build.partitions = huge_app.csv**
+
+
 
 
 
